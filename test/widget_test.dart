@@ -93,7 +93,7 @@ void main() {
           style: TabStyle.textIn,
         ),
       ),
-      Duration(milliseconds: 300),
+      duration: Duration(milliseconds: 300),
     );
     // selected tab has text
     expect(find.byIcon(Icons.add), findsOneWidget);
@@ -143,7 +143,7 @@ void main() {
             style: s,
           ),
         )),
-        Duration(milliseconds: 300),
+        duration: Duration(milliseconds: 300),
       );
       await tester.tap(find.byIcon(Icons.near_me).first, warnIfMissed: false);
       await tester.pumpAndSettle(Duration(milliseconds: 300));
@@ -214,7 +214,7 @@ void main() {
         ),
         bottomNavigationBar: appbar,
       )),
-      Duration(milliseconds: 300),
+      duration: Duration(milliseconds: 300),
     );
     expect(key.currentState?.currentIndex, 2);
     expect(find.text('TAB 0'), findsOneWidget);
@@ -265,7 +265,7 @@ void main() {
           ),
         )),
       )),
-      Duration(milliseconds: 300),
+      duration: Duration(milliseconds: 300),
     );
     expect(key.currentState?.currentIndex, 2);
     await tester.flingFrom(Offset(0, 100), const Offset(600, 100), 10000.0);
@@ -296,7 +296,7 @@ void main() {
           style: TabStyle.textIn,
         ),
       ),
-      Duration(milliseconds: 300),
+      duration: Duration(milliseconds: 300),
     );
     expect(find.text('1'), findsOneWidget);
     await tester.tap(find.byIcon(Icons.near_me));
@@ -315,7 +315,7 @@ void main() {
           },
         ),
       ),
-      Duration(milliseconds: 300),
+      duration: Duration(milliseconds: 300),
     );
     expect(find.text('TAB 0'), findsOneWidget);
     expect(find.text('TAB 1'), findsOneWidget);
@@ -391,7 +391,7 @@ void main() {
           ],
           cornerRadius: 25,
         ),
-        Duration(milliseconds: 300),
+        duration: Duration(milliseconds: 300),
       );
       expect(tester.takeException(), isAssertionError);
       try {
@@ -404,7 +404,7 @@ void main() {
             ],
             cornerRadius: -25,
           ),
-          Duration(milliseconds: 300),
+          duration: Duration(milliseconds: 300),
         );
       } catch (e) {
         expect(e, isAssertionError);
@@ -436,7 +436,7 @@ void main() {
           return false;
         },
       )),
-      Duration(milliseconds: 300),
+      duration: Duration(milliseconds: 300),
     );
     await tester.tap(find.text('B'));
   });
