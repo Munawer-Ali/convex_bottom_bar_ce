@@ -76,3 +76,4 @@ pubspec.lock
 # Pana report
 pana_visual/
 coverage/
+example/ios/Flutter/ephemeral/

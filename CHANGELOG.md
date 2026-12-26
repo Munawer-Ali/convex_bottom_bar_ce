@@ -1,3 +1,11 @@
+## [3.3.0]
+First release as `convex_bottom_bar_ce`, a maintained fork of `convex_bottom_bar` 3.2.0.
+* Changing `initialActiveIndex` after the first build moves the active tab (#147).
+* Tab labels are single line with an ellipsis, no more overflow errors with long labels (#211).
+* Tabs have button semantics, labels and selected state for screen readers (#218, PR #219 by Maurizio Pinotti).
+* Replace deprecated `Matrix4.translate`.
+* Requires Dart 3.
+
 ## [3.2.0]
 * Support flutter 3.7
 

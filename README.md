@@ -1,29 +1,21 @@
-<p align="center"><img src="https://github.com/hacktons/convex_bottom_bar/raw/master/doc/preview.png" alt="appBar preview"></p>
-<p align="center">
-  <a href="https://pub.dev/packages/convex_bottom_bar"><img src="https://img.shields.io/pub/v/convex_bottom_bar.svg" alt="pub.dev"></a>
-  <a href="https://github.com/hacktons/convex_bottom_bar"><img src="https://img.shields.io/badge/platform-flutter-ff69b4.svg" alt="github"></a>
-  <a href="https://coveralls.io/github/hacktons/convex_bottom_bar"><img src="https://coveralls.io/repos/github/hacktons/convex_bottom_bar/badge.svg?branch=master" alt="coverage"></a>
-  <a href="https://pub.dev/packages/convex_bottom_bar/score"><img src="https://img.shields.io/pub/likes/convex_bottom_bar.svg" alt="likes"></a>
-  <a href="https://pub.dev/packages/convex_bottom_bar/score"><img src="https://img.shields.io/pub/popularity/convex_bottom_bar.svg" alt="popularity"></a>
-  <a href="https://codemagic.io/apps/5db10f597d3edb001a6ede16/5db10f597d3edb001a6ede15/latest_build"><img src="https://api.codemagic.io/apps/5db10f597d3edb001a6ede16/5db10f597d3edb001a6ede15/status_badge.svg" alt="build status"></a>
-  <a href="https://github.com/hacktons/convex_bottom_bar/raw/LICENSE"><img src="https://img.shields.io/github/license/hacktons/convex_bottom_bar.svg" alt="license"></a>
-</p>
-<p align="center">
-    <a href="https://github.com/hacktons/convex_bottom_bar/blob/master/README.md">English</a>
-    | <a href="https://github.com/hacktons/convex_bottom_bar/blob/master/README-zh.md">简体中文</a>
-</p>
+# convex_bottom_bar_ce
 
----
+[![pub package](https://img.shields.io/pub/v/convex_bottom_bar_ce.svg)](https://pub.dev/packages/convex_bottom_bar_ce)
+
+<p align="center"><img src="https://github.com/hacktons/convex_bottom_bar/raw/master/doc/preview.png" alt="ConvexAppBar preview"></p>
+
+A maintained fork of [convex_bottom_bar](https://pub.dev/packages/convex_bottom_bar) by Chaobin Wu (hacktons). The last convex_bottom_bar release is 3.2.0 from January 2023. Same API.
+
+**Switching from convex_bottom_bar:** change the dependency to `convex_bottom_bar_ce: ^3.3.0` and imports to `package:convex_bottom_bar_ce/convex_bottom_bar.dart`. Nothing else changes.
+
+**What's fixed in this fork**
+- Long tab labels no longer cause "A RenderFlex overflowed" errors; they stay on one line and end with an ellipsis
+- Changing `initialActiveIndex` from the parent (for example from a `PageView` or your state management) now moves the active tab, no `GlobalKey` needed
+- Tabs are announced as buttons with their label and selected state by VoiceOver/TalkBack (thanks to PR #219 by Maurizio Pinotti)
+- No deprecated `Matrix4.translate`; Dart 3, current Flutter
 
 The official BottomAppBar can only display a notch FAB with an app bar, and sometimes we need a convex FAB. BottomAppBar and NotchShape's implementation inspires this ConvexAppBar.
 
-Online example can be found at [https://appbar.codemagic.app](https://appbar.codemagic.app).
-
-**convex_bottom_bar is now a [Flutter Favorite](https://flutter.dev/docs/development/packages-and-plugins/favorites) package!**
-
-<a href="https://flutter.dev/docs/development/packages-and-plugins/favorites">
-<img height="128" src="https://github.com/hacktons/convex_bottom_bar/raw/master/doc/flutter-favorite.png">
-</a>
 
 Here are some supported style:
 
@@ -46,11 +38,11 @@ Add this to your package's pubspec.yaml file, use the latest version [![Pub](htt
 
 ```yaml
 dependencies:
-  convex_bottom_bar: ^latest_version
+  convex_bottom_bar_ce: ^3.3.0
 ```
 
 ```dart
-import 'package:convex_bottom_bar/convex_bottom_bar.dart';
+import 'package:convex_bottom_bar_ce/convex_bottom_bar.dart';
 
 Scaffold(
   bottomNavigationBar: ConvexAppBar(
@@ -236,3 +228,18 @@ Please file feature requests and bugs at the [issue tracker](https://github.com/
 You like the package ? Buy me a coffee :)
 
 [![ko-fi](doc/donate-kofi1.png)](https://ko-fi.com/hacktons)
+
+
+## FAQ
+
+**Is convex_bottom_bar still maintained?**
+The last convex_bottom_bar release was 3.2.0 in January 2023. `convex_bottom_bar_ce` is a maintained fork with the same API.
+
+**How do I change the active tab of ConvexAppBar from code?**
+Pass your index as `initialActiveIndex` and update it with `setState` (or your state management); `convex_bottom_bar_ce` animates to the new tab. With a `TabController`, call `controller.animateTo(index)` as before.
+
+**My tab label overflows. How do I fix it?**
+In `convex_bottom_bar_ce` labels are limited to one line with an ellipsis. If you want two lines, give the bar more room with `height`.
+
+**Where do I report bugs?**
+On the [issue tracker](https://github.com/Munawer-Ali/convex_bottom_bar_ce/issues).

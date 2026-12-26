@@ -1,7 +1,14 @@
-name: convex_bottom_bar
-description: A Flutter package which implements a ConvexAppBar to show a convex tab in the bottom bar. Theming supported.
-version: 3.2.0
-homepage: https://github.com/hacktons/convex_bottom_bar
+name: convex_bottom_bar_ce
+description: >-
+  Maintained fork of convex_bottom_bar. Bottom navigation bar with a convex (raised) tab, many styles and theming. Fixes overflowing labels, index changes from the parent and screen reader support.
+version: 3.3.0
+repository: https://github.com/Munawer-Ali/convex_bottom_bar_ce
+issue_tracker: https://github.com/Munawer-Ali/convex_bottom_bar_ce/issues
+topics:
+  - navigation
+  - bottom-navigation
+  - tab-bar
+  - widget
 
 environment:
   sdk: ">=3.0.0 <4.0.0"

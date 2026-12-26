@@ -13,8 +13,8 @@
  *  See the License for the specific language governing permissions and
  *  limitations under the License.
  */
-import 'package:convex_bottom_bar/convex_bottom_bar.dart';
-import 'package:convex_bottom_bar/src/style/blend_image_icon.dart';
+import 'package:convex_bottom_bar_ce/convex_bottom_bar.dart';
+import 'package:convex_bottom_bar_ce/src/style/blend_image_icon.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
 
