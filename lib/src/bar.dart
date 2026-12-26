@@ -369,6 +369,7 @@ class ConvexAppBar extends StatefulWidget {
 class ConvexAppBarState extends State<ConvexAppBar>
     with TickerProviderStateMixin {
   int? _currentIndex;
+
   /// get index
   int? get currentIndex => _currentIndex;
   int _warpUnderwayCount = 0;
@@ -525,6 +526,11 @@ class ConvexAppBarState extends State<ConvexAppBar>
         widget.count != oldWidget.count) {
       _updateTabController();
       _resetState();
+    } else if (_controller == null &&
+        widget.initialActiveIndex != null &&
+        widget.initialActiveIndex != oldWidget.initialActiveIndex &&
+        widget.initialActiveIndex != _currentIndex) {
+      animateTo(widget.initialActiveIndex!);
     }
   }
 
@@ -578,9 +584,13 @@ class ConvexAppBarState extends State<ConvexAppBar>
           child: FractionallySizedBox(
               widthFactor: factor,
               alignment: offset,
-              child: GestureDetector(
-                onTap: () => _onTabClick(convexIndex),
-                child: _newTab(convexIndex, active),
+              child: Semantics(
+                button: true,
+                selected: convexIndex == _currentIndex,
+                child: GestureDetector(
+                  onTap: () => _onTabClick(convexIndex),
+                  child: _newTab(convexIndex, active),
+                ),
               )),
         ),
       ],
@@ -599,10 +609,14 @@ class ConvexAppBarState extends State<ConvexAppBar>
       }
       var active = _currentIndex == i;
       children.add(Expanded(
-        child: GestureDetector(
-          behavior: HitTestBehavior.opaque,
-          onTap: () => _onTabClick(i),
-          child: _newTab(i, active),
+        child: Semantics(
+          button: true,
+          selected: active,
+          child: GestureDetector(
+            behavior: HitTestBehavior.opaque,
+            onTap: () => _onTabClick(i),
+            child: _newTab(i, active),
+          ),
         ),
       ));
     }

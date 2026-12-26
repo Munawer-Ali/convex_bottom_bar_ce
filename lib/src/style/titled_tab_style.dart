@@ -77,7 +77,11 @@ class TitledTabStyle extends InnerBuilder {
         clipBehavior: Clip.hardEdge,
         alignment: Alignment.center,
         children: <Widget>[
-          Text(item.title ?? '', style: textStyle),
+          Text(item.title ?? '',
+              style: textStyle,
+              maxLines: 1,
+              overflow: TextOverflow.ellipsis,
+              textAlign: TextAlign.center),
           TransitionContainer.slide(
             reverse: true,
             curve: curve,
@@ -99,7 +103,12 @@ class TitledTabStyle extends InnerBuilder {
     }
     return Semantics(
       label: item.title,
-      child: Center(child: Text(item.title ?? '', style: textStyle)),
+      child: Center(
+          child: Text(item.title ?? '',
+              style: textStyle,
+              maxLines: 1,
+              overflow: TextOverflow.ellipsis,
+              textAlign: TextAlign.center)),
     );
   }
 }

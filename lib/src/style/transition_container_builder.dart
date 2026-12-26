@@ -117,8 +117,10 @@ class FlipBuilder extends TransitionContainerBuilder {
             alignment: Alignment.bottomCenter,
             transform: Matrix4.identity()
               ..setEntry(3, 2, 0.001)
-              ..translate(0.0, (cos(animation.value) * (height / 2)),
-                  ((height / 2) * sin(animation.value)))
+              ..multiply(Matrix4.translationValues(
+                  0.0,
+                  cos(animation.value) * (height / 2),
+                  (height / 2) * sin(animation.value)))
               ..rotateX(-(pi / 2) + animation.value),
             child: Container(
               child: Center(child: bottomChild),
@@ -129,11 +131,11 @@ class FlipBuilder extends TransitionContainerBuilder {
                   alignment: Alignment.bottomCenter,
                   transform: Matrix4.identity()
                     ..setEntry(3, 2, 0.001)
-                    ..translate(
+                    ..multiply(Matrix4.translationValues(
                       0.0,
                       -(height / 2) * sin(animation.value),
-                      ((height / 2) * cos(animation.value)),
-                    )
+                      (height / 2) * cos(animation.value),
+                    ))
                     ..rotateX(animation.value),
                   child: Container(
                     alignment: Alignment.bottomCenter,

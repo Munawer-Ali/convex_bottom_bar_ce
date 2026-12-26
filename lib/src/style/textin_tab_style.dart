@@ -56,7 +56,11 @@ class TextInTabStyle extends InnerBuilder {
             ),
             TransitionContainer.slide(
               curve: curve,
-              child: Text(item.title ?? '', style: textStyle),
+              child: Text(item.title ?? '',
+                  style: textStyle,
+                  maxLines: 1,
+                  overflow: TextOverflow.ellipsis,
+                  textAlign: TextAlign.center),
             ),
           ],
         ),

@@ -52,7 +52,11 @@ class FixedTabStyle extends InnerBuilder {
               color: item.blend ? (c) : null,
               size: style.activeIconSize,
             ),
-            Text(item.title ?? '', style: textStyle)
+            Text(item.title ?? '',
+                style: textStyle,
+                maxLines: 1,
+                overflow: TextOverflow.ellipsis,
+                textAlign: TextAlign.center)
           ],
         ),
       );
@@ -66,7 +70,14 @@ class FixedTabStyle extends InnerBuilder {
     );
     var children = noLabel
         ? <Widget>[icon]
-        : <Widget>[icon, Text(item.title ?? '', style: textStyle)];
+        : <Widget>[
+            icon,
+            Text(item.title ?? '',
+                style: textStyle,
+                maxLines: 1,
+                overflow: TextOverflow.ellipsis,
+                textAlign: TextAlign.center)
+          ];
     return Semantics(
       label: item.title,
       child: Container(

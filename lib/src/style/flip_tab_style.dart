@@ -50,7 +50,11 @@ class FlipTabStyle extends InnerBuilder {
       ];
       var noLabel = style.hideEmptyLabel && hasNoText(item);
       if (!noLabel) {
-        children.add(Text(item.title ?? '', style: textStyle));
+        children.add(Text(item.title ?? '',
+            style: textStyle,
+            maxLines: 1,
+            overflow: TextOverflow.ellipsis,
+            textAlign: TextAlign.center));
       }
       return TransitionContainer.flip(
         data: index,

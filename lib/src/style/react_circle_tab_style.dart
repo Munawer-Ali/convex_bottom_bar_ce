@@ -76,7 +76,11 @@ class ReactCircleTabStyle extends InnerBuilder {
       ),
     ];
     if (!noLabel) {
-      children.add(Text(item.title ?? '', style: textStyle));
+      children.add(Text(item.title ?? '',
+          style: textStyle,
+          maxLines: 1,
+          overflow: TextOverflow.ellipsis,
+          textAlign: TextAlign.center));
     }
     return Semantics(
       label: item.title,
