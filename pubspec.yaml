@@ -1,6 +1,6 @@
 name: convex_bottom_bar_ce
 description: >-
-  Maintained fork of convex_bottom_bar. Bottom navigation bar with a convex (raised) tab, many styles and theming. Fixes overflowing labels, index changes from the parent and screen reader support.
+  Maintained fork of convex_bottom_bar. Bottom navigation bar with a raised convex tab and many styles. Fixes label overflow and index updates.
 version: 3.3.0
 repository: https://github.com/Munawer-Ali/convex_bottom_bar_ce
 issue_tracker: https://github.com/Munawer-Ali/convex_bottom_bar_ce/issues
