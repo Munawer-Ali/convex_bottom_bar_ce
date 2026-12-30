@@ -1,3 +1,7 @@
+## [3.3.3]
+
+* Screenshot on pub.dev and in the README, topics for pub.dev search.
+
 ## [3.3.2]
 
 * No `package:flutter/cupertino.dart` imports (deprecated on newer Flutter), typed `ChipBuilder.build` parameters.

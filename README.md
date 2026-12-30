@@ -6,7 +6,7 @@
 
 A maintained fork of [convex_bottom_bar](https://pub.dev/packages/convex_bottom_bar) by Chaobin Wu (hacktons). The last convex_bottom_bar release is 3.2.0 from January 2023. Same API.
 
-**Switching from convex_bottom_bar:** change the dependency to `convex_bottom_bar_ce: ^3.3.2` and imports to `package:convex_bottom_bar_ce/convex_bottom_bar.dart`. Nothing else changes.
+**Switching from convex_bottom_bar:** change the dependency to `convex_bottom_bar_ce: ^3.3.3` and imports to `package:convex_bottom_bar_ce/convex_bottom_bar.dart`. Nothing else changes.
 
 **What's fixed in this fork**
 - Long tab labels no longer cause "A RenderFlex overflowed" errors; they stay on one line and end with an ellipsis
@@ -29,6 +29,8 @@ Here are some supported style:
 |            **button**             |         **fixed corner**         |                           |
 | ![](doc/appbar-single-button.png) | ![](doc/appbar-corner-fixed.png) |                           |
 
+<img src="https://raw.githubusercontent.com/Munawer-Ali/convex_bottom_bar_ce/master/screenshots/convex_bottom_bar.png" width="360" alt="ConvexAppBar in react, fixed circle and flip styles with badges" />
+
 ## How to use
 Typically ConvexAppBar can work with `Scaffold` by setup its `bottomNavigationBar`.
 
@@ -38,7 +40,7 @@ Add this to your package's pubspec.yaml file, use the latest version [![Pub](htt
 
 ```yaml
 dependencies:
-  convex_bottom_bar_ce: ^3.3.2
+  convex_bottom_bar_ce: ^3.3.3
 ```
 
 ```dart
