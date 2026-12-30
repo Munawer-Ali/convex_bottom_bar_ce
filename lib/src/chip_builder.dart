@@ -49,7 +49,7 @@ class DefaultChipBuilder extends ChipBuilder {
   });
 
   @override
-  Widget build(_, child, i, active) {
+  Widget build(BuildContext _, Widget child, int i, bool active) {
     var chip = chips[i];
     if (chip == null || chip == '') {
       return child;

@@ -6,7 +6,7 @@
 
 A maintained fork of [convex_bottom_bar](https://pub.dev/packages/convex_bottom_bar) by Chaobin Wu (hacktons). The last convex_bottom_bar release is 3.2.0 from January 2023. Same API.
 
-**Switching from convex_bottom_bar:** change the dependency to `convex_bottom_bar_ce: ^3.3.0` and imports to `package:convex_bottom_bar_ce/convex_bottom_bar.dart`. Nothing else changes.
+**Switching from convex_bottom_bar:** change the dependency to `convex_bottom_bar_ce: ^3.3.2` and imports to `package:convex_bottom_bar_ce/convex_bottom_bar.dart`. Nothing else changes.
 
 **What's fixed in this fork**
 - Long tab labels no longer cause "A RenderFlex overflowed" errors; they stay on one line and end with an ellipsis
@@ -38,7 +38,7 @@ Add this to your package's pubspec.yaml file, use the latest version [![Pub](htt
 
 ```yaml
 dependencies:
-  convex_bottom_bar_ce: ^3.3.0
+  convex_bottom_bar_ce: ^3.3.2
 ```
 
 ```dart
