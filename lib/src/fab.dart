@@ -15,6 +15,7 @@
  */
 
 import 'package:convex_bottom_bar_ce/src/painter.dart';
+// ignore: deprecated_member_use
 import 'package:flutter/material.dart';
 
 /// Single convex button widget

@@ -14,7 +14,7 @@
  *  limitations under the License.
  */
 
-import 'package:flutter/material.dart';
+import 'package:flutter/widgets.dart';
 
 import '../../convex_bottom_bar.dart';
 

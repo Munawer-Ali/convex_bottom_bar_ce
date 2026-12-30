@@ -1,3 +1,7 @@
+## [3.3.1]
+
+* Imports `package:flutter/widgets.dart` wherever Material isn't needed, so the package analyzes cleanly on Flutter 3.47+ (Material moving to `material_ui`) and still supports older Flutter versions.
+
 ## [3.3.0]
 First release as `convex_bottom_bar_ce`, a maintained fork of `convex_bottom_bar` 3.2.0.
 * Changing `initialActiveIndex` after the first build moves the active tab (#147).
